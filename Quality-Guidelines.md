@@ -25,7 +25,9 @@ The green box touches the car exactly at its edges.
     
   ![](http://i.imgur.com/CELVZWI.png)
 * How do I label traffic lights?
- * Label the entire traffic light (i.e. light and pole). 
+ * Label traffic light's inner or outer frame (or something in between that). Do NOT include the pole. If there a multiple traffic lights adjacent to each other, label them as well. The following examples and everything in between them are both acceptable.
+  * Ex. ![](http://i.imgur.com/iuK4ouG.jpg)
+  * Ex. ![](http://i.imgur.com/ZYrL60h.jpg)
 * Does this qualify as a ...?
  * [Refer to guidelines here](Object-Specific-Guidelines)
 * How do I deal with cars partially inside a frame of the video?

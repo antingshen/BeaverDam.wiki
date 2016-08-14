@@ -1,4 +1,3 @@
-## Annotations Quality Control
 Your annotations (the boxes that you draw) must follow a strict guideline. The borders of the box must be touching the edge of the object. If it isn't clear whether or not something is a part of the object, do your best to try to get it as accurate as possible. Furthermore, if your box is out of range at first, you are always free to fix it by dragging the borders or the corners of the box to restretch it. You can even move the box around by selecting it (clicking it) and dragging it around with your mouse. Below is an example of sample annotations. 
 
 ### Bad Example

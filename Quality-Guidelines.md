@@ -16,9 +16,20 @@ This annotation is better but not great. The tiny red light near the top of the 
 The green box touches the car exactly at its edges.
 
 ### FAQ
-* After I draw my annotations, they disappear. Why?  
- * Boxes have a minimum size and will automatically disappear if they reach that size. Ignore any object too small for now.
+* Should each car be annotated individually?
+ * Yes, there should be a box for each car that you see. Do NOT draw one box to cover more than one car.
 * How do I deal with overlapping objects?
  * Give an educated guess on how large the object is and where it reaches to.
  * For example, the white pickup truck is covered by the car behind it, but we can give a reasonable estimate of how large it is.
-    ![](http://i.imgur.com/CELVZWI.png)
+    
+  ![](http://i.imgur.com/CELVZWI.png)
+* How do I label traffic lights and are street lights traffic lights?
+ * Label the entire traffic light (i.e. light and pole). No, street lights are not traffic lights.
+* How do I deal with cars partially inside a frame of the video?
+ * Draw the box of roughly the same size as the object and move it to the object to cover it. We'll add padding to the video in a future update. 
+* What do I do when there’s nothing in the frame?
+ * Nothing.
+* What if I have a highway with a ton of cars?
+ * Label all of them. More money for you!
+* After I draw my annotations, they disappear. Why?  
+ * Boxes have a minimum size and will automatically disappear if they reach that size. Ignore any object too small for now.

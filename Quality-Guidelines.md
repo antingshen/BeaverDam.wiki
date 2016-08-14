@@ -24,8 +24,10 @@ The green box touches the car exactly at its edges.
  * For example, the white pickup truck is covered by the car behind it, but we can give a reasonable estimate of how large it is.
     
   ![](http://i.imgur.com/CELVZWI.png)
-* How do I label traffic lights and are street lights traffic lights?
- * Label the entire traffic light (i.e. light and pole). No, street lights are not traffic lights.
+* How do I label traffic lights?
+ * Label the entire traffic light (i.e. light and pole). 
+* Does this qualify as a ...?
+ * [Refer to guidelines here](Object-Specific-Guidelines)
 * How do I deal with cars partially inside a frame of the video?
  * Draw the box of roughly the same size as the object and move it to the object to cover it. We'll add padding to the video in a future update. 
 * What do I do when there’s nothing in the frame?

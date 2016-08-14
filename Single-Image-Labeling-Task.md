@@ -1,4 +1,4 @@
-Your task is to box every [object of interest](objects) in the given image.
+Your task is to box every object of interest in the given image.
 You will be awarded a bonus per object you box.
 If there are no such objects, submit without boxing anything.
 Video controls are not used for this task. 

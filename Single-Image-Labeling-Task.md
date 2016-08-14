@@ -7,4 +7,5 @@ We reserve the right to reject low quality work.
 ### Please understand the following pages
 - [Drawing boxes](drawing)
 - [Quality requirements](quality)
-- [Object specific guidelines](objects)
+
+You may refer to our [object specific guidelines](Object-Specific-Guidelines) if you're unsure whether something should be labeled.
